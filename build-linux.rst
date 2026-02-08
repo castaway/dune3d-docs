@@ -15,6 +15,9 @@ Make sure you got these dependencies installed:
 *  opencascade
 *  uuid
 *  libepoxy
+*  libpng
+*  freetype2
+*  harfbuzz
 *  pkg-config (build-time only)
 *  librsvg (build-time only)
 *  glm (build-time only, since it's just headers)
@@ -25,6 +28,7 @@ Make sure you got these dependencies installed:
 *  git (build-time only, required when building from a git repo)
 *  python-gobject (build-time only)
 *  python-cairo (build-time only)
+*  python-bind11 (build-time only)
 
 And a C++ compiler that supports ``format``.
 
